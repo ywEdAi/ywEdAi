@@ -25,18 +25,18 @@ My work spans 0→1 product building and production ML systems at FAANG scale. T
       <p>A living map of how learning questions become product experiments, then reusable systems.</p>
     </td>
     <td width="50%">
-      <h3><a href="https://ai-youtube-sensei.vercel.app">YouTube Sensei</a></h3>
+      <h3><a href="https://www.videosensei.space/">Video Sensei</a></h3>
       <p>A question-driven language tutor that turns authentic video, clips, and transcripts into retrieval practice and a next learning action.</p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3><a href="https://www.writewithverso.com/dashboard">Verso — AI Editor</a></h3>
-      <p>A voice-first writing workspace that turns spoken thought into editable prose without giving up authorship.</p>
+      <h3><a href="https://ywedai.github.io/teachable-figures/">Teachable Figures</a></h3>
+      <p>Interactive learning figures that let learners predict a result, change a cause, and explain what they observe.</p>
     </td>
     <td width="50%">
-      <h3><a href="https://omniverse-git-codex-knowledge-workspace-v1-yipossibles-projects.vercel.app/studio">Omniverse Studio</a></h3>
-      <p>A research workspace where text, visual structure, and evidence remain connected, editable, and traceable.</p>
+      <h3><a href="https://www.openlangkit.space/">OpenLanguageKit</a></h3>
+      <p>An open curriculum and practice toolkit for building language-learning experiences around knowledge points, sequences, and practice types.</p>
     </td>
   </tr>
 </table>
