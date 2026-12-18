@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/readme/hero.png" width="100%" alt="Yi Wang builds AI products that turn learning science and human expertise into inspectable workflows.">
+  <img src="./assets/readme/teachable.png" width="100%" alt="Yi Wang · AI and learning science. Make everything teachable. A paper rabbit brings a pendulum experiment to life in a notebook.">
 </p>
 
 <p align="center">
@@ -11,9 +11,7 @@
 
 ## Hi, I'm Yi.
 
-**What can a learner do on their own after the AI tutor steps away?**
-
-I build AI tools for young people who are still learning how to organize what they know, spot patterns, and question their own conclusions. I want the tools to give them more practice doing that work themselves.
+A line in a video you didn’t catch. A sketch of a pendulum. The split second you missed a strike in kendo. I build AI tools that let you start with the thing you’re curious about, try an idea, and see what happens.
 
 I'm a staff software engineer working on online safety and machine learning at a FAANG company. I earned my EdD at Johns Hopkins.
 
@@ -52,11 +50,23 @@ I'm a staff software engineer working on online safety and machine learning at a
   </tr>
 </table>
 
-## How I study learning
+## Research in progress
 
-**Paper2Intervention.** A price goes up 20% and then down 20%. Are you back where you started? In one lesson I built, two learners predict separately, compare their reasoning, then each solve a new problem **before either answer is revealed**. That timing gives them a chance to discover which price each percentage applies to.
+### Paper2Intervention
 
-**Long-Horizon Tutoring Benchmark.** A correct answer can hide who did the work. I designed a 91-item evaluation that distinguishes a tutor's hints from steps it supplied outright. My next test asks whether a simulated learner can solve a new problem without the tutor or chat history. How does that compare with what they could already do, or with the same time spent practicing alone?
+**You’ve read a promising study. What would it take to use it in your classroom?**
+
+[Paper2Agent](https://github.com/jmiao24/Paper2Agent) turns research papers into agents. In my adaptation for education, the agent’s first job is to help a teacher decide what the research should become.
+
+Would a prompt or reusable skill be enough? Does the lesson call for a UX change, a new app, or a teaching agent? The workflow checks that choice against the original study. If teachers had the final say over feedback, an approval step in an existing tool might matter more than a new chatbot.
+
+### Long-Horizon Tutoring Benchmark
+
+**Can an AI tutor teach a smaller model a skill it can use on its own?**
+
+I’m designing a benchmark for one-on-one tutoring over the course of a project. The learner’s model weights stay fixed, but it decides what to try, how to organize what it discovers, and what to ask next. A failed experiment might change the learner’s question and, in turn, what the tutor chooses to teach.
+
+I’m interested in where three things diverge: **what the tutor actually does**, **what the learner reports as helpful**, and **what the learner does differently** when it encounters a new problem without the tutor.
 
 ## Open source
 
